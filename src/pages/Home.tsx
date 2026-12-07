@@ -230,10 +230,10 @@ export default function Home() {
         >
           <div className="hero-figure-slot">
             <img
-              src="/hero-figure.png?v=4"
+              src="/hero-figure.png?v=5"
               alt="Mur Mur 13 tattoo artist"
-              width={769}
-              height={1024}
+              width={1087}
+              height={1446}
               decoding="async"
               fetchPriority="high"
             />
