@@ -13,6 +13,28 @@ const LanguageContext = createContext<LanguageContextType | undefined>(
   undefined
 );
 
+const SUPPORTED: Language[] = ["ru", "ro", "en"];
+
+function detectDeviceLanguage(): Language {
+  const tags = [...(navigator.languages ?? []), navigator.language].filter(
+    Boolean
+  ) as string[];
+
+  for (const tag of tags) {
+    const lower = tag.toLowerCase();
+    const primary = lower.split("-")[0];
+
+    // Moldovan often reported as mo / ro-MD
+    if (primary === "ro" || primary === "mo" || lower.startsWith("ro-")) {
+      return "ro";
+    }
+    if (primary === "ru" || lower.startsWith("ru-")) return "ru";
+    if (primary === "en" || lower.startsWith("en-")) return "en";
+  }
+
+  return "ru";
+}
+
 export const useLanguage = () => {
   const context = useContext(LanguageContext);
   if (!context) {
@@ -29,46 +51,22 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({
   children,
 }) => {
   const [language, setLanguageState] = useState<Language>(() => {
-    // Проверяем сохраненный язык в localStorage
-    const saved = localStorage.getItem("language") as Language;
-    if (saved && ["ru", "ro", "en"].includes(saved)) {
-      return saved;
+    try {
+      const saved = localStorage.getItem("language") as Language | null;
+      if (saved && SUPPORTED.includes(saved)) return saved;
+    } catch {
+      /* private mode */
     }
-
-    // Определяем язык устройства - проверяем все предпочитаемые языки
-    const getBrowserLanguage = (): Language => {
-      // Получаем все языки браузера
-      const languages = navigator.languages || [navigator.language];
-
-      for (const lang of languages) {
-        const langCode = lang.toLowerCase().split("-")[0]; // Берем только основной код (ru, ro, en)
-
-        if (langCode === "ro") return "ro";
-        if (langCode === "en") return "en";
-        if (langCode === "ru") return "ru";
-
-        // Проверяем полные коды для румынского
-        if (lang.toLowerCase().startsWith("ro")) return "ro";
-        // Проверяем полные коды для русского
-        if (lang.toLowerCase().startsWith("ru")) return "ru";
-      }
-
-      // Fallback на язык браузера
-      const browserLang = navigator.language.toLowerCase();
-      if (browserLang.startsWith("ro")) return "ro";
-      if (browserLang.startsWith("en")) return "en";
-      if (browserLang.startsWith("ru")) return "ru";
-
-      // По умолчанию русский
-      return "ru";
-    };
-
-    return getBrowserLanguage();
+    return detectDeviceLanguage();
   });
 
   const setLanguage = (lang: Language) => {
     setLanguageState(lang);
-    localStorage.setItem("language", lang);
+    try {
+      localStorage.setItem("language", lang);
+    } catch {
+      /* ignore */
+    }
     document.documentElement.lang = lang;
   };
 
@@ -76,18 +74,22 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({
     document.documentElement.lang = language;
   }, [language]);
 
-  // Импортируем переводы
   const [translations, setTranslations] = useState<any>(null);
 
   useEffect(() => {
+    let cancelled = false;
     import(`../translations/${language}.json`)
-      .then((module) => setTranslations(module.default))
-      .catch(() => {
-        // Fallback на русский если перевод не найден
-        import(`../translations/ru.json`)
-          .then((module) => setTranslations(module.default))
-          .catch(() => setTranslations({}));
-      });
+      .then((module) => {
+        if (!cancelled) setTranslations(module.default);
+      })
+      .catch(() =>
+        import(`../translations/ru.json`).then((module) => {
+          if (!cancelled) setTranslations(module.default);
+        })
+      );
+    return () => {
+      cancelled = true;
+    };
   }, [language]);
 
   const t = (key: string): any => {
@@ -96,10 +98,7 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({
     let value: any = translations;
     for (const k of keys) {
       value = value?.[k];
-      if (value === undefined) {
-        console.warn(`Translation missing for key: ${key}`);
-        return key;
-      }
+      if (value === undefined) return key;
     }
     return value;
   };

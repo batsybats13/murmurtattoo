@@ -42,11 +42,15 @@
   }
 }
 
-/* Оптимизация скролла - убрали smooth для производительности */
 html {
-  scroll-behavior: auto;
-  /* GPU ускорение скролла */
+  scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 /* Улучшение производительности при скролле */
@@ -91,10 +95,21 @@ img {
   background: #000000;
   color: #ffffff;
   position: relative;
-  font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont,
+  font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont,
     sans-serif;
   padding-bottom: 100px;
   overflow-x: hidden;
+}
+
+.site--landing {
+  padding-bottom: 0;
+  background: #0a0a0a;
+}
+
+@media (max-width: 640px) {
+  .site--landing .landing-nav-cta span.cta-full {
+    display: none;
+  }
 }
 
 /* Prevent FOUC - hide content until loaded */
@@ -181,7 +196,7 @@ img {
 /* Cookie Banner */
 .cookie-banner {
   position: fixed;
-  bottom: 100px;
+  bottom: 1.5rem;
   left: 1.5rem;
   right: 1.5rem;
   max-width: 500px;

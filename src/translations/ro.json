@@ -7,7 +7,7 @@
     "booking": "Programare"
   },
   "home": {
-    "description": "Studio profesional de tatuaje în Chișinău. Facem tatuaje de calitate și onest. Spunem prețul imediat, creăm vizualizare 3D înainte de început, ajutăm cu îngrijirea după. Abordare individuală pentru fiecare client.",
+    "description": "Fac tatuaje în Chișinău. Un client pe zi — discutăm schița, prețul și îngrijirea înainte.",
     "telegram": "Telegram",
     "book": "Programează-te",
     "stats": {
@@ -16,89 +16,140 @@
       "location": "Unde suntem"
     }
   },
+  "landing": {
+    "nav": {
+      "home": "Acasă",
+      "about": "Despre",
+      "work": "Lucrări",
+      "process": "Proces",
+      "styles": "Stiluri"
+    },
+    "book": "Programează-te",
+    "quote": "Artă care rămâne cu tine",
+    "location": "Chișinău, Moldova",
+    "seeWork": "Vezi lucrări",
+    "figureHint": "Aici vine imaginea personajului",
+    "aboutHeadline": "Tatuator full-time",
+    "aboutKicker": "Studio",
+    "aboutLine1": "Tatuator",
+    "aboutLine2": "full-time",
+    "aboutPoint1": "Preț din start",
+    "aboutPoint2": "3D înainte de sesiune",
+    "aboutPoint3": "Ajutor la îngrijire",
+    "contactMe": "Programează",
+    "connect": "Scrie",
+    "closeQuote": "Scrie-ne — răspundem în maxim o zi și discutăm schița",
+    "closeTitle": "Ink with Mur Mur",
+    "seoTitle": "Studio de tatuaje în Chișinău — Mur Mur 13 Tattoo"
+  },
   "benefits": {
-    "tag": "Avantajele noastre",
-    "title": "De ce ne alegi",
+    "tag": "Avantaje",
+    "title": "Ce contează",
     "items": {
       "individual": {
-        "title": "Abordare individuală",
-        "text": "În fiecare zi lucrăm doar cu o singură persoană. Nu mai e nimeni, doar tu și maestrul. Concentrare completă pe tatuajul tău, fără grabă și distrageri. Atmosferă confortabilă pentru crearea unei lucrări perfecte."
+        "title": "Un client pe zi",
+        "text": "Doar tu și maestrul. Fără grabă, fără sală de așteptare."
       },
       "visualization": {
-        "title": "Vizualizare înainte de început",
-        "text": "Facem vizualizare 3D și îți arătăm cum va arăta tatuajul pe corpul tău. Poți schimba ceva, ajusta dimensiunea, culoarea sau poziționarea înainte de începerea lucrului. Fără surprize."
+        "title": "Mai întâi 3D",
+        "text": "Vezi cum stă pe corp. Dimensiunea și locul se pot schimba înainte să începem."
       },
       "pricing": {
-        "title": "Prețuri transparente",
-        "text": "Spunem prețul exact în euro (€) înainte de începerea lucrului. Fără plăți ascunse, suplimente sau surprize. Totul onest și transparent."
+        "title": "Preț înainte de lucru",
+        "text": "Suma în euro din start. Fără suplimente „pe loc”."
       }
     }
   },
   "process": {
-    "tag": "Cum lucrăm",
-    "title": "Ce va avea loc",
+    "tag": "Proces",
+    "title": "Cum merge",
     "steps": {
       "consultation": {
-        "label": "CONSULTARE ȘI PREGĂTIRE",
+        "label": "Înainte",
         "items": [
-          "Scrie-ne pe Telegram sau Instagram",
-          "Arată-ne imagini, idei sau schițe care îți plac",
-          "Discutăm stilul, dimensiunea, poziționarea și detaliile",
-          "Creăm vizualizare 3D a viitorului tatuaj",
-          "Aprobăm schița finală și prețul",
-          "Programăm pentru un moment convenabil pentru tine"
+          "Scrii pe Telegram sau Instagram",
+          "Trimiți referințe și idei",
+          "Stabilim schița, 3D și prețul",
+          "Alegem o zi potrivită"
         ]
       },
       "process": {
-        "label": "PROCESUL DE APLICARE",
+        "label": "Sesiunea",
         "items": [
-          "Atmosferă plăcută și relaxantă în studio",
-          "Totul este steril, curat și sigur (ace de unică folosință, mănuși)",
-          "Pornim muzica pe care o iubești sau liniște",
-          "Poți urmări seriale, citi sau pur și simplu te relaxezi",
-          "Facem pauze când este nevoie",
-          "Verificăm constant starea ta"
+          "Steril: ace de unică folosință și mănuși",
+          "Muzică, serial sau liniște — cum îți e bine",
+          "Pauze când ai nevoie"
         ]
       },
       "aftercare": {
-        "label": "ÎNGRIJIRE ȘI SUPORT",
+        "label": "După",
         "items": [
-          "Facem fotografii profesionale ale lucrării gata",
-          "Îți dau instrucțiuni detaliate pentru îngrijire",
-          "Îți oferim toate produsele necesare pentru vindecare",
-          "Verificăm cum se vindecă după 1 săptămână (online)",
-          "Verificăm rezultatul după 4 săptămâni (în studio)",
-          "Corecție gratuită dacă este necesar (în decurs de o lună)"
+          "Instrucțiuni și produse pentru vindecare",
+          "Verificare online după o săptămână",
+          "Control în studio după o lună",
+          "Corecție gratuită, dacă e nevoie"
         ]
       }
     }
   },
   "styles": {
-    "tag": "Stiluri de tatuaje",
-    "description": "Familiarizează-te cu diferite stiluri de tatuaje. Imaginile prezentate servesc ca exemple vizuale pentru înțelegerea caracteristicilor fiecărui stil și nu sunt lucrări ale maestrului.",
-    "loading": "Se încarcă galeria...",
+    "tag": "Stiluri",
+    "description": "Exemple de stiluri pentru orientare. Lucrările reale sunt pe Instagram.",
+    "loading": "Se încarcă…",
     "modal": {
       "close": "Închide",
-      "prevImage": "Imaginea anterioară",
-      "nextImage": "Imaginea următoare",
-      "disclaimer": "Imaginile prezentate servesc ca exemple vizuale pentru înțelegerea caracteristicilor fiecărui stil și nu sunt lucrări ale maestrului."
+      "prevImage": "Anterior",
+      "nextImage": "Următor",
+      "disclaimer": "Exemple de stiluri, nu lucrările maestrului. Portofoliul e pe Instagram."
     },
     "categories": {
-      "classic": "Stiluri clasice principale",
-      "monochrome": "Stiluri monocrome (Lucrare neagră)"
+      "classic": "Clasic",
+      "monochrome": "Black work"
+    },
+    "items": {
+      "old-school": "Stil american clasic. Contururi negre groase, paletă limitată, forme simple: ancore, trandafiri, rândunele, inimi.",
+      "new-school": "Versiune modernă a old school. Culori vii, estetică cartoon, volum și proporții exagerate.",
+      "neo-traditional": "Evoluția stilului tradițional. Mai multe detalii și culori, accente realiste în compoziție clasică.",
+      "blackwork": "Umpleri negre dense, geometrie, minimalism. Contrast puternic și durabilitate.",
+      "fine-line": "Linii fine, detalii îngrijite. Potrivit pentru lucrări mici și litere.",
+      "dotwork": "Volum și textură prin puncte de densități diferite. Adesea cu geometrie.",
+      "realism": "Fotorealism, portrete, degradeuri. Mult detaliu, lumină și umbră.",
+      "hyperrealism": "Realism la maxim — volum, textură și adâncime aproape ca o fotografie.",
+      "portrait": "Portrete de oameni, animale, personaje. Contează trăsăturile și emoția.",
+      "minimalism": "Forme simple, linii subțiri, clar și scurt. Mai puțin e mai bine.",
+      "geometric": "Geometrie, mandale, motive sacre. Simetrie și linii precise.",
+      "chicano": "Negru-gri cu caligrafie și motive religioase.",
+      "trash-polka": "Realism amestecat cu abstract. Roșu și negru, colaj, energie dură.",
+      "ornamental": "Ornamente și motive. Simetrie, adesea pe zone mari ale corpului.",
+      "watercolor": "Ca acuarela: treceri moi, margini difuze, culoare vie.",
+      "japanese": "Irezumi: dragoni, crapi, sakura, samurai. Culori tari și poveste clară.",
+      "lettering": "Litere și caligrafie. De la o frază scurtă la o compoziție complexă.",
+      "mandala": "Geometrie sacră, cercuri și simetrie. Adesea spate, piept, brațe.",
+      "surrealism": "Realitate amestecată cu fantezie, imagini ciudate și logică de vis.",
+      "abstract": "Forme libere și culoare fără un subiect literar.",
+      "3d": "Volum și adâncime — ca și cum tatuajul iese din piele.",
+      "optic-illusion": "Iluzii optice, perspectivă distorsionată, paradoxuri vizuale.",
+      "cartoon": "Stil cartoon: culori vii, personaje, estetică jucăușă.",
+      "sketch": "Ca o schiță în creion: linii vii și o neglijare artistică.",
+      "engraving": "Aspect de gravură: linii clare și hașuri, ca în ilustrațiile vechi.",
+      "black-gray": "Doar negru și gri. Degradeuri și volum fără culoare."
     }
   },
   "feed": {
     "tag": "Portofoliu",
-    "title": "Lucrările noastre",
-    "description": "Vezi exemple ale lucrărilor noastre pe Instagram. Facem tatuaje în diferite stiluri: de la minimalism la realism, de la clasic la artă modernă. Fiecare lucrare este unică și este creată special pentru client.",
-    "openProfile": "Deschide profilul pe Instagram →"
+    "title": "Lucrări",
+    "description": "Sesiuni recente. Apasă pe foto — se deschide postul pe Instagram.",
+    "openProfile": "Instagram",
+    "moreWorks": "Mai multe lucrări"
   },
   "booking": {
-    "tag": "Programare pentru consultare",
-    "title": "Contactează-ne",
-    "description": "Scrie-ne direct pe Telegram, Viber, WhatsApp sau Instagram. Răspundem în 24 de ore și discutăm toate detaliile viitorului tău tatuaj.",
-    "location": "Unde ne găsești",
-    "openMap": "Deschide în Google Maps →"
+    "tag": "Programare",
+    "title": "Programare",
+    "description": "Scrie pe Telegram, WhatsApp, Viber sau Instagram. De obicei răspundem în maxim o zi.",
+    "location": "Adresă",
+    "phone": "Telefon",
+    "openMap": "Google Maps →",
+    "showMap": "Deschide harta",
+    "closeMap": "Închide harta ×"
   }
 }

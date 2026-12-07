@@ -3,34 +3,70 @@ import { useLanguage } from "../contexts/LanguageContext";
 import "./LanguageSwitcher.css";
 
 const languages = [
-  { code: "ru", name: "Рус", display: "RU" },
-  { code: "ro", name: "Rom", display: "RO" },
-  { code: "en", name: "Eng", display: "EN" },
+  { code: "ru" as const, display: "RU" },
+  { code: "ro" as const, display: "RO" },
+  { code: "en" as const, display: "EN" },
 ];
 
-export default function LanguageSwitcher() {
+type Props = {
+  variant?: "dropdown" | "inline";
+  onPick?: () => void;
+};
+
+export default function LanguageSwitcher({
+  variant = "dropdown",
+  onPick,
+}: Props) {
   const { language, setLanguage } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const handleClickOutside = (event: MouseEvent) => {
+    if (variant !== "dropdown") return;
+    const onOutside = (e: MouseEvent) => {
       if (
         dropdownRef.current &&
-        !dropdownRef.current.contains(event.target as Node)
+        !dropdownRef.current.contains(e.target as Node)
       ) {
         setIsOpen(false);
       }
     };
+    document.addEventListener("mousedown", onOutside);
+    return () => document.removeEventListener("mousedown", onOutside);
+  }, [variant]);
 
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
+  const pick = (code: (typeof languages)[number]["code"]) => {
+    setLanguage(code);
+    setIsOpen(false);
+    onPick?.();
+  };
 
-  const currentLanguage =
-    languages.find((lang) => lang.code === language) || languages[0];
+  if (variant === "inline") {
+    return (
+      <div
+        className="language-switcher language-switcher--inline"
+        role="group"
+        aria-label="Language"
+      >
+        {languages.map((lang) => (
+          <button
+            key={lang.code}
+            type="button"
+            className={`language-inline-btn ${
+              language === lang.code ? "is-active" : ""
+            }`}
+            aria-pressed={language === lang.code}
+            onClick={() => pick(lang.code)}
+          >
+            {lang.display}
+          </button>
+        ))}
+      </div>
+    );
+  }
+
+  const current =
+    languages.find((l) => l.code === language) || languages[0];
 
   return (
     <div
@@ -38,17 +74,18 @@ export default function LanguageSwitcher() {
       ref={dropdownRef}
     >
       <button
+        type="button"
         className="language-switcher-button"
-        onClick={() => setIsOpen(!isOpen)}
+        onClick={() => setIsOpen((v) => !v)}
         aria-label="Switch language"
+        aria-expanded={isOpen}
       >
-        <span className="language-circle">{currentLanguage.display}</span>
+        <span className="language-circle">{current.display}</span>
         <svg
           className={`language-arrow ${isOpen ? "open" : ""}`}
-          width="10"
-          height="10"
           viewBox="0 0 12 12"
           fill="none"
+          aria-hidden
         >
           <path
             d="M2 4L6 8L10 4"
@@ -58,26 +95,24 @@ export default function LanguageSwitcher() {
             strokeLinejoin="round"
           />
         </svg>
-        {isOpen && (
-          <div className="language-dropdown">
-            {languages
-              .filter((lang) => lang.code !== language)
-              .map((lang, index) => (
-                <button
-                  key={lang.code}
-                  className="language-option"
-                  onClick={() => {
-                    setLanguage(lang.code as "ru" | "ro" | "en");
-                    setIsOpen(false);
-                  }}
-                  style={{ animationDelay: `${index * 0.05}s` }}
-                >
-                  <span className="language-circle">{lang.display}</span>
-                </button>
-              ))}
-          </div>
-        )}
       </button>
+      {isOpen && (
+        <div className="language-dropdown" role="listbox">
+          {languages
+            .filter((l) => l.code !== language)
+            .map((lang) => (
+              <button
+                key={lang.code}
+                type="button"
+                className="language-option"
+                role="option"
+                onClick={() => pick(lang.code)}
+              >
+                {lang.display}
+              </button>
+            ))}
+        </div>
+      )}
     </div>
   );
 }

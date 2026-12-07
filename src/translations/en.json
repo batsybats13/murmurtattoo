@@ -7,98 +7,149 @@
     "booking": "Booking"
   },
   "home": {
-    "description": "Professional tattoo studio in Chișinău. We make quality and honest tattoos. We'll tell you the price right away, create a 3D visualization before starting, help with aftercare. Individual approach to each client.",
+    "description": "Tattooing in Chișinău. One client a day — we talk through the sketch, price, and aftercare first.",
     "telegram": "Telegram",
-    "book": "Book Appointment",
+    "book": "Book",
     "stats": {
       "experience": "Experience",
       "response": "Response time",
       "location": "Where we are"
     }
   },
+  "landing": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "work": "Work",
+      "process": "Process",
+      "styles": "Styles"
+    },
+    "book": "Book a session",
+    "quote": "Art that stays with you",
+    "location": "Chișinău, Moldova",
+    "seeWork": "See work",
+    "figureHint": "Character image goes here",
+    "aboutHeadline": "Full-time tattoo artist",
+    "aboutKicker": "Studio",
+    "aboutLine1": "Full-time",
+    "aboutLine2": "tattoo artist",
+    "aboutPoint1": "Price upfront",
+    "aboutPoint2": "3D before we ink",
+    "aboutPoint3": "Aftercare help",
+    "contactMe": "Book",
+    "connect": "Message",
+    "closeQuote": "Drop a message — we reply within a day and talk through the sketch",
+    "closeTitle": "Ink with Mur Mur",
+    "seoTitle": "Tattoo studio in Chișinău — Mur Mur 13 Tattoo"
+  },
   "benefits": {
-    "tag": "Our advantages",
-    "title": "Why choose us",
+    "tag": "Perks",
+    "title": "What matters",
     "items": {
       "individual": {
-        "title": "Individual approach",
-        "text": "We work with only one person per day. No one else, just you and the master. Full concentration on your tattoo, without rush and distractions. Comfortable atmosphere for creating the perfect work."
+        "title": "One client a day",
+        "text": "Just you and the artist. No rush, no waiting room crowd."
       },
       "visualization": {
-        "title": "Visualization before starting",
-        "text": "We'll create a 3D visualization and show you how the tattoo will look on your body. You can change something, adjust the size, color or placement before starting work. No surprises."
+        "title": "3D first",
+        "text": "See how it sits on your body. Size and placement can change before we start."
       },
       "pricing": {
-        "title": "Transparent pricing",
-        "text": "We'll tell you the exact price in euros (€) before starting work. No hidden fees, surcharges or surprises. Everything is honest and transparent."
+        "title": "Price before work",
+        "text": "Euro amount upfront. No surprise add-ons at the chair."
       }
     }
   },
   "process": {
-    "tag": "How we work",
-    "title": "What will happen",
+    "tag": "Process",
+    "title": "How it goes",
     "steps": {
       "consultation": {
-        "label": "CONSULTATION AND PREPARATION",
+        "label": "Before",
         "items": [
-          "Write to us on Telegram or Instagram",
-          "Show us pictures, ideas or sketches you like",
-          "We'll discuss style, size, placement and details",
-          "We'll create a 3D visualization of the future tattoo",
-          "We'll approve the final sketch and price",
-          "We'll schedule for a time convenient for you"
+          "Message on Telegram or Instagram",
+          "Send references and ideas",
+          "We lock sketch, 3D, and price",
+          "Pick a day that works"
         ]
       },
       "process": {
-        "label": "APPLICATION PROCESS",
+        "label": "Session",
         "items": [
-          "Pleasant and relaxing atmosphere in the studio",
-          "Everything is sterile, clean and safe (disposable needles, gloves)",
-          "We'll play music you love or silence",
-          "You can watch series, read or just relax",
-          "We take breaks when needed",
-          "We constantly check your well-being"
+          "Sterile setup: single-use needles and gloves",
+          "Music, a show, or quiet — your call",
+          "Breaks whenever you need"
         ]
       },
       "aftercare": {
-        "label": "AFTERCARE AND SUPPORT",
+        "label": "After",
         "items": [
-          "We'll take professional photos of the finished work",
-          "I'll give you detailed aftercare instructions",
-          "We'll provide all necessary healing products",
-          "We'll check how it's healing after 1 week (online)",
-          "We'll check the result after 4 weeks (in studio)",
-          "Free correction if needed (within a month)"
+          "Care guide and healing products",
+          "Online check after a week",
+          "Studio check after a month",
+          "Free touch-up if needed"
         ]
       }
     }
   },
   "styles": {
-    "tag": "Tattoo styles",
-    "description": "Familiarize yourself with different tattoo styles. The images presented serve as visual examples for understanding the characteristics of each style and are not the master's works.",
-    "loading": "Loading gallery...",
+    "tag": "Styles",
+    "description": "Style references for orientation. Live work is on Instagram.",
+    "loading": "Loading…",
     "modal": {
       "close": "Close",
-      "prevImage": "Previous image",
-      "nextImage": "Next image",
-      "disclaimer": "The images presented serve as visual examples for understanding the characteristics of each style and are not the master's works."
+      "prevImage": "Previous",
+      "nextImage": "Next",
+      "disclaimer": "Style examples, not the artist's pieces. Portfolio is on Instagram."
     },
     "categories": {
-      "classic": "Main classic styles",
-      "monochrome": "Monochrome styles (Black work)"
+      "classic": "Classic",
+      "monochrome": "Black work"
+    },
+    "items": {
+      "old-school": "Classic American style. Bold black outlines, limited palette, simple shapes: anchors, roses, swallows, hearts.",
+      "new-school": "Modern take on old school. Bright colors, cartoon feel, volume and exaggerated proportions.",
+      "neo-traditional": "Evolution of traditional. More detail and color, realist accents in a classic composition.",
+      "blackwork": "Solid black fills, geometry, minimalism. High contrast and lasting wear.",
+      "fine-line": "Fine lines, careful detail. Great for small pieces and lettering.",
+      "dotwork": "Volume and texture through dots of varying density. Often paired with geometry.",
+      "realism": "Photorealism, portraits, gradients. Lots of detail, light and shadow work.",
+      "hyperrealism": "Realism pushed further — volume, texture and depth almost like a photo.",
+      "portrait": "Portraits of people, animals, characters. Likeness and emotion matter most.",
+      "minimalism": "Simple shapes, thin lines, short and clear. Less is more.",
+      "geometric": "Geometry, mandalas, sacred patterns. Symmetry and precise lines.",
+      "chicano": "Black-and-gray with lettering and religious motifs.",
+      "trash-polka": "Realism mixed with abstract. Red and black, collage, rough energy.",
+      "ornamental": "Ornaments and patterns. Symmetry, often across larger body areas.",
+      "watercolor": "Like watercolor: soft blends, loose edges, lively color.",
+      "japanese": "Irezumi: dragons, koi, sakura, samurai. Bold color and strong narrative.",
+      "lettering": "Lettering and calligraphy. From a short phrase to a full composition.",
+      "mandala": "Sacred geometry, circles and symmetry. Often back, chest, arms.",
+      "surrealism": "Reality mixed with fantasy, strange images and dream logic.",
+      "abstract": "Free forms and color without a literal subject.",
+      "3d": "Depth and volume — like the tattoo lifts off the skin.",
+      "optic-illusion": "Optical illusions, skewed perspective, visual paradoxes.",
+      "cartoon": "Cartoon style: bright color, characters, playful look.",
+      "sketch": "Like a pencil sketch: lively lines and intentional roughness.",
+      "engraving": "Engraving look: crisp lines and hatching, like old illustrations.",
+      "black-gray": "Black and gray only. Gradients and volume without color."
     }
   },
   "feed": {
     "tag": "Portfolio",
-    "title": "Our works",
-    "description": "See examples of our works on Instagram. We make tattoos in different styles: from minimalism to realism, from classic to modern art. Each work is unique and created specifically for the client.",
-    "openProfile": "Open profile on Instagram →"
+    "title": "Work",
+    "description": "Recent sessions. Tap a photo to open the Instagram post.",
+    "openProfile": "Instagram",
+    "moreWorks": "More work"
   },
   "booking": {
-    "tag": "Book a consultation",
-    "title": "Contact us",
-    "description": "Write to us directly on Telegram, Viber, WhatsApp or Instagram. We'll respond within 24 hours and discuss all the details of your future tattoo.",
-    "location": "Where we are located",
-    "openMap": "Open in Google Maps →"
+    "tag": "Booking",
+    "title": "Booking",
+    "description": "Message on Telegram, WhatsApp, Viber, or Instagram. We usually reply within a day.",
+    "location": "Address",
+    "phone": "Phone",
+    "openMap": "Google Maps →",
+    "showMap": "Open map",
+    "closeMap": "Close map ×"
   }
 }
