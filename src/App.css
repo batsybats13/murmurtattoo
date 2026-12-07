@@ -228,6 +228,12 @@ img {
   line-height: 1.5;
 }
 
+.cookie-more {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .cookie-actions {
   display: flex;
   gap: 0.75rem;

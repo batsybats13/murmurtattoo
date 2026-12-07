@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../contexts/LanguageContext";
 import LanguageSwitcher from "../components/LanguageSwitcher";
@@ -642,6 +643,8 @@ export default function Home() {
             <span>© Mur Mur 13 · Chișinău · 2026</span>
             <div className="close-bar-links">
               <a href="#book">{t("landing.book")}</a>
+              <Link to="/privacy">{t("legal.privacyLink")}</Link>
+              <Link to="/privacy">{t("legal.cookiesLink")}</Link>
             </div>
           </div>
         </div>

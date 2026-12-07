@@ -151,5 +151,45 @@
     "openMap": "Google Maps →",
     "showMap": "Deschide harta",
     "closeMap": "Închide harta ×"
+  },
+  "legal": {
+    "title": "Politica de confidențialitate",
+    "updated": "Actualizat: decembrie 2026",
+    "lead": "Site-ul este vitrina studioului Mur Mur 13 din Chișinău. Mai jos — ce date atingem și de ce. Întrebări? Scrie pe Telegram.",
+    "cookieTitle": "Cookies",
+    "cookieText": "Păstrăm în browser doar ce e necesar: limba site-ului și alegerea ta privind cookies. Fără trackere publicitare sau analytics pe site.",
+    "accept": "Accept",
+    "decline": "Refuz",
+    "more": "Detalii",
+    "privacyLink": "Confidențialitate",
+    "cookiesLink": "Cookies",
+    "contactHeading": "Contact",
+    "contactBody": "Pentru întrebări despre date personale, scrie direct:",
+    "sections": [
+      {
+        "heading": "Cine suntem",
+        "body": "Mur Mur 13 Tattoo Studio (Chișinău, Moldova). Site: murmurtattoo.com. Contact: Telegram @MurMur13tattoo, Instagram @murmur13tattoo, telefon +373 789 863 38."
+      },
+      {
+        "heading": "Ce colectăm",
+        "body": "Pe site aproape nu colectăm nimic.\n\n• Limba interfeței (localStorage)\n• Alegerea privind cookies (localStorage)\n\nDacă ne scrii pe Telegram, Instagram, WhatsApp sau Viber, rămân doar datele pe care le trimiți tu (nume, referințe, telefon) — pentru consultație și programare."
+      },
+      {
+        "heading": "Cookies și tehnologii similare",
+        "body": "Nu setăm cookies publicitare de la terți.\n\nFolosim localStorage:\n• murmur-cookie-ok — reține alegerea cookies\n• language — limba aleasă (ru / ro / en)\n\nCa site-ul să se deschidă în limba potrivită și bannerul să nu apară de fiecare dată."
+      },
+      {
+        "heading": "Servicii terțe",
+        "body": "Linkurile duc spre Telegram, Instagram, WhatsApp, Viber, TikTok și uneori hărți. Aceste servicii au propriile reguli. Nu controlăm cookies-urile lor după ce părăsești site-ul."
+      },
+      {
+        "heading": "Cât timp păstrăm",
+        "body": "Înregistrările din localStorage rămân până le ștergi din browser. Conversațiile din messenger le păstrăm doar cât e nevoie pentru programare și îngrijire."
+      },
+      {
+        "heading": "Drepturile tale",
+        "body": "Poți cere clarificări, corectări sau ștergerea datelor din conversații. Scrie pe Telegram @MurMur13tattoo. Poți și șterge cookies/localStorage din setările browserului."
+      }
+    ]
   }
 }

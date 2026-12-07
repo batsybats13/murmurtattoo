@@ -151,5 +151,45 @@
     "openMap": "Google Maps →",
     "showMap": "Open map",
     "closeMap": "Close map ×"
+  },
+  "legal": {
+    "title": "Privacy Policy",
+    "updated": "Updated: December 2026",
+    "lead": "This site is the Mur Mur 13 tattoo studio page in Chișinău. Here’s what data we touch and why. Questions? Message us on Telegram.",
+    "cookieTitle": "Cookies",
+    "cookieText": "We only store what’s needed in your browser: site language and your cookie choice. No ad trackers or analytics on this site.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "more": "Learn more",
+    "privacyLink": "Privacy",
+    "cookiesLink": "Cookies",
+    "contactHeading": "Contact",
+    "contactBody": "For privacy questions, reach us directly:",
+    "sections": [
+      {
+        "heading": "Who we are",
+        "body": "Mur Mur 13 Tattoo Studio (Chișinău, Moldova). Website: murmurtattoo.com. Contact: Telegram @MurMur13tattoo, Instagram @murmur13tattoo, phone +373 789 863 38."
+      },
+      {
+        "heading": "What we collect",
+        "body": "The website itself collects almost nothing.\n\n• Interface language (localStorage)\n• Cookie consent choice (localStorage)\n\nIf you message us on Telegram, Instagram, WhatsApp, or Viber, we only get what you send (name, references, phone) — needed for consults and booking."
+      },
+      {
+        "heading": "Cookies and similar tech",
+        "body": "We don’t set third-party ad cookies.\n\nWe use browser localStorage:\n• murmur-cookie-ok — remember cookie choice\n• language — selected language (ru / ro / en)\n\nSo the site opens in the right language and the banner doesn’t pop every visit."
+      },
+      {
+        "heading": "Third-party services",
+        "body": "Links go to Telegram, Instagram, WhatsApp, Viber, TikTok, and sometimes maps. Those services have their own policies. We don’t control their cookies after you leave our site."
+      },
+      {
+        "heading": "How long we keep data",
+        "body": "localStorage entries stay until you clear them or reset your choice. Messenger chats are kept only as long as needed for booking and aftercare."
+      },
+      {
+        "heading": "Your rights",
+        "body": "You can ask us to clarify, correct, or delete data from our chats. Message Telegram @MurMur13tattoo. You can also clear cookies/localStorage in your browser settings."
+      }
+    ]
   }
 }
