@@ -1,12 +1,12 @@
 [build]
-  command = "npm run build"
+  # Install ourselves so UI NODE_ENV/NPM_CONFIG_PRODUCTION can't strip vite/rollup
+  command = "npm ci --include=dev --include=optional && npm run build"
   publish = "dist"
 
 [build.environment]
   NODE_VERSION = "20"
-  # If UI has NODE_ENV=production, npm skips vite (devDependency) and build dies.
-  NPM_CONFIG_PRODUCTION = "false"
   NETLIFY_USE_YARN = "false"
+  # Do not set NPM_CONFIG_PRODUCTION here — if UI has it as "true", delete it in Netlify settings.
 
 [[redirects]]
   from = "/*"
