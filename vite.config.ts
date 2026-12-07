@@ -41,15 +41,8 @@ export default defineConfig({
       },
     },
     chunkSizeWarningLimit: 1000,
-    // Включаем сжатие
-    minify: "terser",
-    terserOptions: {
-      compress: {
-        drop_console: true, // Удаляем console.log в production
-        drop_debugger: true,
-      },
-    },
-    // Оптимизация CSS
+    // esbuild minify — lighter on Netlify memory than terser
+    minify: "esbuild",
     cssCodeSplit: true,
     cssMinify: true,
   },
